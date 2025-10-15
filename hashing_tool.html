@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hashing Tool | SecureMe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+  <script src="js/hashing.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <img src="images/logo.svg" alt="SecureMe" class="logo">
+      <span class="brand">SecureMe</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="password_checker.html">Password Strength</a></li>
+      <li><a href="hashing_tool.html">Hashing Tool</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="login.html" class="btn small">Login</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h2>Hashing Tool</h2>
+      <p class="muted">Generate hash for any text (MD5 via CryptoJS).</p>
+      <textarea id="textInput" rows="3" class="input" placeholder="Enter text to hash"></textarea>
+      <select id="algo" class="input">
+        <option value="SHA-256">SHA-256</option>
+        <option value="SHA-1">SHA-1</option>
+        <option value="MD5">MD5</option>
+      </select>
+      <div class="actions">
+        <button class="btn" onclick="generateHash()">Generate</button>
+      </div>
+      <pre id="output" class="result"></pre>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 SecureMe</div>
+  </footer>
+</body>
+</html>
